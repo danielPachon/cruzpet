@@ -4,7 +4,7 @@ name: cruzpet
 
 services:
   postgres:
-    image: postgres:17-alpine
+    image: postgres:19-alpine
     profiles: [core]
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-cruzpet}
